@@ -1,0 +1,3 @@
+## 1 November 2017
+We discussed some risks based on today's lectures, and how they would affect the product and the users. We revised our project proposal to reflect some of the questions we received after exchanging ideas with another group in class. 
+In the coming week, we will continue to search for a sponsor. We also will begin to outline how we will tackle such a large project, and we will make additional revisions to the project proposal along the way.
