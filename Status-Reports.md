@@ -1,3 +1,13 @@
+## 13 December 2017
+On Saturday, we met and had a Skype call with our sponsor. We worked out some of the details on the project, and exactly what our final goal is. We also spend a lot of the meeting time getting the dependencies installed on all our computers, such as the python image library and IPython. We spent a lot of the evening on Wednesday wrapping up our presentation and finalizing some of the code. We had the idea of applying the Deepdream algorithm to some of the images in the presentation, like the picture of our namesake crayons. 
+## 6 December 2017
+This past week has mostly been watching presentations and seeing what we'll need to include in ours. We're going to explain Deepdream and some of the underlying technologies, like convolutional neural networks. We're then going to talk about how we're going to be using Deepdream and how we'll be integrating it within Photoshop or Gimp for artists to easily use. Finally, we'll show some wireframes of the interface. We'll end the presentation with a demo of the Deepdream engine hallucinating on something. 
+## 29 November 2017
+Between Thanksgiving break and Monday's cancelled class, we haven't gotten a whole lot done. Presentations are starting next week, so we'll be working on that and finishing the prototype.
+## 22 November 2017
+We finally have a sponsor! Ben contacted Rick Roelke, his boss from his summer internship, and he seemed very interested in what we're working on. It helps that one of us already knows him too. We talked to him via email for a bit and briefed him on what's going on for the rest of the semester, and we'll adjust our proposal document to reflect any input he has. 
+We have been working with the aforementioned Deepdream-Tensorflow tutorial, and it's exactly what we need. Nathan has been spearheading this part so far, and he's adding some additional functionality to make the operations more customizable by adding arguments to the command line.
+As for lecture material, we began considering what kind of information will be included in our software specification. There will be some details on the components of our product, as well as use cases and troubleshooting. Once we start actually making the specification, we'll have more detailed contents. The first step is to finish the prototype!
 ## 15 November 2017
 We discussed exactly what we want to accomplish for the prototype in class on Wednesday. This has amounted to building a functional backend (i.e., getting a properly-working implementation of DeepDream which can produce generated artwork adhering to the inputted parameters). Once the functionality is approved by our sponsor, we will work on making an intuitive and easy-to-use UI.   
   
