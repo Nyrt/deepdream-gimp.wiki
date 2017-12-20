@@ -19,8 +19,14 @@ The frontend will be a Gimp plugin which will allow the user to integrate the al
 
 ## Backend
 The algorithm itself is implemented in Tensorflow, which will be running in python executed by the frontend plugin.
-During one iteration of the Deep Dream algorithm, the gradient of the input image with respect to the target features (typically calculated to maximize the selected features) are calculated and added to the image, multiplied by a "step size." This is repeated many times, resulting in a feedback effect which gradually accentuates the specific features wherever they appear in the image. As runtime is a strong concern, our implementation has a few tricks which help it run more efficiently. The input image is scaled down based on a predefined number of "octaves" and iteratively scaled up throughout the algorithm. This helps in two ways-- first, the algorithm is much faster on smaller images, and second, it helps create more large-scale structure, as the algorithm is applied at multiple scales, resulting in more cohesive images. 
+
+During one iteration of the Deep Dream algorithm, the gradient of the input image with respect to the target features (typically calculated to maximize the selected features) are calculated and added to the image, multiplied by a "step size." This is repeated many times, resulting in a feedback effect which gradually accentuates the specific features wherever they appear in the image. 
+
+As runtime is a strong concern, our implementation has a few tricks which help it run more efficiently. The input image is scaled down based on a predefined number of "octaves" and iteratively scaled up throughout the algorithm. This helps in two ways-- first, the algorithm is much faster on smaller images, and second, it helps create more large-scale structure, as the algorithm is applied at multiple scales, resulting in more cohesive images. 
 The second major modification made is intended to solve the problem that the neural network only works with fixed size of images. The input image is cut into a grid with a random offset and the effect is applied iteratively across the tiles. The offset is randomized between each iteration, however, which prevents visible seams from appearing in the final image.
+
 Masking will be performed by accepting the mask as a greyscale bitmap alongside the image and multiplying the gradients by the values in the mask at that location when they are applied. 
+
 Stretch goal:
+
 As Tensorflow has a standardized method for saving neural network architectures and weights, and functions exist for automatically computing gradients independent of architecture, it should be possible to make the algorithm modular enough that we can substitute in (somewhat) arbitrary neural network checkpoints, allowing an even broader degree of control and customizability to the user. 
