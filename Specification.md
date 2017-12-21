@@ -20,6 +20,11 @@ As with most specifications, it is helpful to see some real-world examples of ho
 
 **Scenario 1: Chris**
 Chris is an artist who has hit a bit of a creative lull. He's been trying to come up with ideas for new pieces, but every time he starts one, he feels it's just the "same old, same old." He's read about recent advances in the technological side of art, such as generative artwork, but he's been intimidated by the learning curve. 
+Chris reads about a plugin for Gimp (the software he uses) that incorporates some of this technology. After a few minutes, he figures out how to control the parameters, what the different classes mean, and so on. He experiments with the sliders and the weights and he comes up with an image of a Spanish villa with eyespots all over it. This gives Chris the inspiration spark that he had been looking for, and he even incorporates some of the image straight from the filter.
+
+**Scenario 2: Teresa**
+Teresa is a camp counselor for a STEM summer workshop in Boston. She works with middle school students who are interested in computer science, and her specialty is in machine learning. Since machine learning is such a prevalent part of the future of the computer science industry but it is so theoretical, she has been struggling to find enough applications of ML principles that are easy enough to demonstrate to children, and engaging enough to keep them interested and potentially make them want to pursue the field.
+Teresa discovers **Laser Lemon**, and immediately knows that this would be a perfect addition to her curriculum. It has just the right levels of simplicity and weirdness for her campers, and it is an excellent application of the neural network principles that she was trying to demonstrate. The campers pick out images they like and apply dozens of filters to them, producing sci-fi nightmares and abstract animal limbs, and they all ask their parents to come back the same camp next summer!
 
 ## Frontend
 The frontend will be a Gimp plugin which will allow the user to integrate the algorithm into their existing workflow or software artists are likely to be familiar with. The interface will include:
