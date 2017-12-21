@@ -31,7 +31,7 @@ The frontend will be a Gimp plugin which will allow the user to integrate the al
 * Controls for the degree/power of the effect 
 * A menu for loading (and saving) presets
 * Ability to mask out parts of the image (part of the Gimp plugin interface)
-* Stretch goal: interface for selecting from multiple different networks.
+* _Stretch goal_: interface for selecting from multiple different networks.
 
 
 ## Backend
@@ -44,6 +44,6 @@ The second major modification made is intended to solve the problem that the neu
 
 Masking will be performed by accepting the mask as a greyscale bitmap alongside the image and multiplying the gradients by the values in the mask at that location when they are applied. 
 
-Stretch goal:
+_Stretch goal_:
 
 As Tensorflow has a standardized method for saving neural network architectures and weights, and functions exist for automatically computing gradients independent of architecture, it should be possible to make the algorithm modular enough that we can substitute in (somewhat) arbitrary neural network checkpoints, allowing an even broader degree of control and customizability to the user. 
