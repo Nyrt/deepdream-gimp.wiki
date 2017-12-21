@@ -10,10 +10,6 @@ Our benchmarks for success are:
 2. Intuitive interface
 3. Easy integration into existing workflow
 
-## Non Goals
-
-
-
 ## Scenarios
 
 As with most specifications, it is helpful to see some real-world examples of how this product would be used by people. We offer two scenarios.
