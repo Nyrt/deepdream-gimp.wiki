@@ -1,3 +1,5 @@
+## 20 December 2017
+We had our presentation on Thursday, which went well. Time for a short break while we finish the rest of our finals! On Wednesday, we worked on the specification. We started by transforming the material from our presentation into a spec format, and working on it from there. The biggest thing missing that we're adding is details on the backend of the product, since that wasn't mentioned in the presentation. We'll continue making progress on the specification throughout the rest of the week.
 ## 13 December 2017
 On Saturday, we met and had a Skype call with our sponsor. We worked out some of the details on the project, and exactly what our final goal is. We also spend a lot of the meeting time getting the dependencies installed on all our computers, such as the python image library and IPython. We spent a lot of the evening on Wednesday wrapping up our presentation and finalizing some of the code. We had the idea of applying the Deepdream algorithm to some of the images in the presentation, like the picture of our namesake crayons. 
 ## 6 December 2017
