@@ -14,6 +14,13 @@ Our benchmarks for success are:
 
 
 
+## Scenarios
+
+As with most specifications, it is helpful to see some real-world examples of how this product would be used by people. We offer two scenarios.
+
+**Scenario 1: Chris**
+Chris is an artist who has hit a bit of a creative lull. He's been trying to come up with ideas for new pieces, but every time he starts one, he feels it's just the "same old, same old." He's read about recent advances in the technological side of art, such as generative artwork, but he's been intimidated by the learning curve. 
+
 ## Frontend
 The frontend will be a Gimp plugin which will allow the user to integrate the algorithm into their existing workflow or software artists are likely to be familiar with. The interface will include:
 * A preview window showing a low resolution version of the final effect, for tuning parameters
