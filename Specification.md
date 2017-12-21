@@ -1,3 +1,6 @@
+## Overview
+**Laser Lemon** is a machine learning-based tool for artists. It is built off of the Google Deepdream engine, which "hallucinates" upon images by maximizing or minimizing features found within the image that correlate to a given class. This will, of course, be explained in much more detail in the relevant sections.
+
 ## Motivation & Goals
 
 Deep learning algorithms have artistic applications that are inaccessible to people without a significant amount of domain knowledge. 
@@ -6,6 +9,10 @@ Our benchmarks for success are:
 1. Wide range of creative control
 2. Intuitive interface
 3. Easy integration into existing workflow
+
+## Non Goals
+
+
 
 ## Frontend
 The frontend will be a Gimp plugin which will allow the user to integrate the algorithm into their existing workflow or software artists are likely to be familiar with. The interface will include:
