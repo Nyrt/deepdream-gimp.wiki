@@ -33,6 +33,7 @@ The frontend will be a Gimp plugin which will allow the user to integrate the al
 * Ability to mask out parts of the image (part of the Gimp plugin interface)
 * _Stretch goal_: interface for selecting from multiple different networks.
 
+![Wireframe](https://raw.githubusercontent.com/Nyrt/LaserLemon/master/spec%20wireframe.png)
 
 ## Backend
 The algorithm itself is implemented in Tensorflow, which will be running in python executed by the frontend plugin.
