@@ -1,5 +1,5 @@
 ## 27 December 2017
-Since the specification is due on the 21st, we spent most of the day finishing it up. Nathan added a lot of information on the backend, Edward added some use cases and an overview of the project, and Ben added some wireframes of the general layout of the interface.
+Since the specification is due on the 21st, we spent most of the day finishing it up. Nathan added a lot of information on the backend, Edward added some use cases and an overview of the project, and Ben added some wireframes of the general layout of the interface. That's all for 2017!
 ## 20 December 2017
 We had our presentation on Thursday, which went well. Time for a short break while we finish the rest of our finals! On Wednesday, we worked on the specification. We started by transforming the material from our presentation into a spec format, and working on it from there. The biggest thing missing that we're adding is details on the backend of the product, since that wasn't mentioned in the presentation. We'll continue making progress on the specification throughout the rest of the week.
 ## 13 December 2017
