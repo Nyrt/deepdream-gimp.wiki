@@ -1,3 +1,5 @@
+## 30 March 2018
+We now have the deepdream plugin running in Gimp. We have a rudimentary interface which simply passes the values as parameters to the main function: iterations, strength, number of octaves, and octave scale. The output appears to be as we expected. Future changes include changing the interface to be more graphical, i.e. including sliders, and adding the ability to specify a class from the softmax layer rather than using the same feature layer every time.
 ## 27 December 2017
 Since the specification is due on the 21st, we spent most of the day finishing it up. Nathan added a lot of information on the backend, Edward added some use cases and an overview of the project, and Ben added some wireframes of the general layout of the interface. That's all for 2017!
 ## 20 December 2017
